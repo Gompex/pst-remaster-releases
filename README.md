@@ -23,6 +23,12 @@ An unofficial fan remaster of *Planescape: Torment* in Unity, with 5E compatible
 2. Start **PST Remaster Launcher.exe**. Windows may warn you because the program isn't signed: *More info*, then *Run anyway*.
 3. The launcher finds your game, prepares it, and offers new versions when they come out.
 
+## Found a problem?
+
+Press **F8** in the game, or click *Report a problem* in the launcher. It makes a zip with a picture, your game as it stands and the logs, and opens [a new issue](https://github.com/Gompex/pst-remaster-releases/issues/new) where you can post it. Nothing is sent by itself, and your Windows name is taken out.
+
+## Good to know
+
 Windows 10 or 11, 64-bit. Please don't share the `Converted` folder: it is made from your copy of the game.
 
 The painted townspeople in conversations are AI-generated and come with the download. Sharper art and added voices are optional and made on your own PC.
